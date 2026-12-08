@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Bavindu%20Yeshan&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%40%20CyphLab%20%E2%80%A2%20Backend%20Specialist&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Bavindu%20Yeshan&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%40%20CyphLab&descAlignY=58&descSize=20" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Bavinduyeshan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+CyphLab;Backend+Specialist+%E2%9A%99%EF%B8%8F;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Docker+%E2%80%A2+PostgreSQL+%E2%80%A2+Cloud;Building+secure%2C+scalable+systems+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+CyphLab;Main+focus%3A+Backend+Development+%E2%9A%99%EF%B8%8F;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Docker+%E2%80%A2+PostgreSQL+%E2%80%A2+Cloud;Building+secure%2C+scalable+systems+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,13 +20,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer at CyphLab** who specializes in **backend engineering**. I design and build secure, scalable APIs, microservices and cloud-ready systems, and I also build full-stack web and Flutter mobile applications end to end.
+I'm a **Software Engineer at CyphLab** with a **main focus on backend development**. I design and build secure, scalable APIs, microservices and cloud-ready systems, and I also work across the stack, building web and Flutter mobile applications end to end.
 
 ```java
 public class BavinduYeshan {
 
     private final String role      = "Software Engineer @ CyphLab";
-    private final String focus     = "Backend Engineering";
+    private final String mainFocus = "Backend Development";
     private final String[] backend = { "Java", "Spring Boot", "Node.js", "REST", "Microservices" };
     private final String[] data    = { "PostgreSQL", "MySQL", "MongoDB", "Redis" };
     private final String[] devops  = { "Docker", "Linux", "Nginx", "GitHub Actions", "AWS" };
